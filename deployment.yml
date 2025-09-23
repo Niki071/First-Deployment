@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: deployment
+metadata:
+  name: nginx1
+  labels:
+    environment: dev
+    app: nginx
+spec:
+  containers:
+  - name: nginx1
+    image: nginx
+    ports:
+    - containerPort: 80
